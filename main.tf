@@ -3,19 +3,19 @@ resource "aws_appstream_fleet" "appstream_fleets" {
 
   instance_type                      = each.value.instance_type
   name                               = each.value.name
-  stream_view                        = each.value.stream_view
-  region                             = each.value.region
-  max_user_duration_in_seconds       = each.value.max_user_duration_in_seconds
-  max_sessions_per_instance          = each.value.max_sessions_per_instance
-  image_name                         = each.value.image_name
-  image_arn                          = each.value.image_arn
-  idle_disconnect_timeout_in_seconds = each.value.idle_disconnect_timeout_in_seconds
-  iam_role_arn                       = each.value.iam_role_arn
-  fleet_type                         = each.value.fleet_type
-  enable_default_internet_access     = each.value.enable_default_internet_access
-  display_name                       = each.value.display_name
-  disconnect_timeout_in_seconds      = each.value.disconnect_timeout_in_seconds
   description                        = each.value.description
+  disconnect_timeout_in_seconds      = each.value.disconnect_timeout_in_seconds
+  display_name                       = each.value.display_name
+  enable_default_internet_access     = each.value.enable_default_internet_access
+  fleet_type                         = each.value.fleet_type
+  iam_role_arn                       = each.value.iam_role_arn
+  idle_disconnect_timeout_in_seconds = each.value.idle_disconnect_timeout_in_seconds
+  image_arn                          = each.value.image_arn
+  image_name                         = each.value.image_name
+  max_sessions_per_instance          = each.value.max_sessions_per_instance
+  max_user_duration_in_seconds       = each.value.max_user_duration_in_seconds
+  region                             = each.value.region
+  stream_view                        = each.value.stream_view
   tags                               = each.value.tags
   tags_all                           = each.value.tags_all
 
